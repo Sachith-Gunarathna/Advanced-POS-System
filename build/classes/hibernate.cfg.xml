@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+    "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/pos_system?useSSL=false</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Sachith20040606@</property>
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+        <property name="show_sql">true</property>
+        <property name="hibernate.c3p0.min_size">5</property>
+        <property name="hibernate.c3p0.max_size">20</property>
+        <property name="hibernate.c3p0.timeout">300</property>
+        <property name="hibernate.c3p0.max_statements">50</property>
+        <property name="hibernate.c3p0.idle_test_period">3000</property>
+        <mapping class="hibernate.ActiveStatus"/>
+        <mapping class="hibernate.Role"/>
+        <mapping class="hibernate.Admin"/>
+        <mapping class="hibernate.User"/>
+        <mapping class="hibernate.Address"/>
+        <mapping class="hibernate.GroupProduct"/>
+        <mapping class="hibernate.Tax"/>
+        <mapping class="hibernate.Product"/>
+        <mapping class="hibernate.ProductHasTax"/>
+        <mapping class="hibernate.StockControl"/>
+        <mapping class="hibernate.SystemLanguage"/>
+        <mapping class="hibernate.BrAndQrTypes"/>
+        <mapping class="hibernate.CompanyData"/>
+        <mapping class="hibernate.PaymentMethod"/>
+        <mapping class="hibernate.Invoices"/>
+        <mapping class="hibernate.InvoiceItems"/>
+    </session-factory>
+</hibernate-configuration>
