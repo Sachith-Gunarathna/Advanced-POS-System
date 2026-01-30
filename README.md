@@ -1,1 +1,1 @@
-# Advanced-POS-System.
+# Advanced-POS-System
