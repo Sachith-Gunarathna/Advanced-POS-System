@@ -23,6 +23,7 @@ public class Home extends javax.swing.JFrame {
 
     public int getDOCUMRNT_TYPE_ID() {
         return DOCUMRNT_TYPE_ID;
+        
     }
 
     public void setDOCUMRNT_TYPE_ID(int DOCUMRNT_TYPE_ID) {
