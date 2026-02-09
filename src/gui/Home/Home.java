@@ -138,7 +138,6 @@ public class Home extends javax.swing.JFrame {
 
         jPanel1 = new javax.swing.JPanel();
         jPanel2 = new javax.swing.JPanel();
-        jLabel8 = new javax.swing.JLabel();
         pictureBox2 = new model.CustomeComponanets.PictureBox();
         DASHBOARD = new javax.swing.JPanel();
         dhbText = new javax.swing.JLabel();
@@ -205,16 +204,8 @@ public class Home extends javax.swing.JFrame {
         jPanel2.setForeground(new java.awt.Color(255, 255, 255));
         jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jLabel8.setBackground(new java.awt.Color(0, 0, 0));
-        jLabel8.setFont(new java.awt.Font("Lucida Fax", 1, 18)); // NOI18N
-        jLabel8.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel8.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel8.setText("COMPANY NAME");
-        jLabel8.setToolTipText("LogOut");
-        jPanel2.add(jLabel8, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 110, 210, 20));
-
-        pictureBox2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-system-100.png"))); // NOI18N
-        jPanel2.add(pictureBox2, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 30, 70, 70));
+        pictureBox2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/logo2.png"))); // NOI18N
+        jPanel2.add(pictureBox2, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 50, 200, 50));
 
         DASHBOARD.setBackground(new java.awt.Color(51, 51, 51));
         DASHBOARD.setBorder(javax.swing.BorderFactory.createMatteBorder(2, 0, 2, 0, new java.awt.Color(72, 143, 254)));
@@ -1291,7 +1282,6 @@ public class Home extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel11;
     private javax.swing.JLabel jLabel12;
     private javax.swing.JLabel jLabel13;
-    private javax.swing.JLabel jLabel8;
     private javax.swing.JLabel jLabel9;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
