@@ -12,6 +12,7 @@ public class Menu extends javax.swing.JFrame {
 
     public Menu(Admin un) {
         initComponents();
+        setBackground(new Color(0,0,0,0));
         username = un;
         setUpBackground();
     }
@@ -77,8 +78,9 @@ public class Menu extends javax.swing.JFrame {
         setAlwaysOnTop(true);
         setUndecorated(true);
 
+        jPanel1 = new model.CustomeComponanets.RoundedPanel(50);
         jPanel1.setBackground(new java.awt.Color(0, 0, 0));
-        jPanel1.setBorder(new javax.swing.border.LineBorder(new java.awt.Color(255, 255, 255), 1, true));
+        jPanel1.setForeground(new java.awt.Color(0, 0, 0));
         jPanel1.setFocusable(false);
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 

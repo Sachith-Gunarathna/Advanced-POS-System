@@ -1,5 +1,6 @@
 package model.CustomeComponanets;
 
+import java.awt.BasicStroke;
 import java.awt.Dimension;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
@@ -32,6 +33,11 @@ public class RoundedPanel extends JPanel {
             graphics.fillRoundRect(0, 0, width - 1, height - 1, arcs.width, arcs.height);
         }
 
+        if (getForeground() != null) {
+            graphics.setColor(getForeground());
+            graphics.setStroke(new BasicStroke(2));
+            graphics.drawRoundRect(0, 0, width - 1, height - 1, arcs.width, arcs.height);
+        }
     }
 
 }

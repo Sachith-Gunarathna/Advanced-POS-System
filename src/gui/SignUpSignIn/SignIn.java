@@ -4,6 +4,7 @@ import com.formdev.flatlaf.FlatDarkLaf;
 import gui.Invoice.Invoice;
 import hibernate.Admin;
 import hibernate.HibernateUtil;
+import java.awt.Color;
 import org.hibernate.Criteria;
 import org.hibernate.Session;
 import org.hibernate.criterion.Criterion;
@@ -14,6 +15,7 @@ public class SignIn extends javax.swing.JFrame {
 
     public SignIn() {
         initComponents();
+        setBackground(new Color(0,0,0,0));
         Notifications.getInstance().setJFrame(this);
         jTextField1.setOpaque(false);
          jPasswordField1.setOpaque(false);
@@ -40,8 +42,9 @@ public class SignIn extends javax.swing.JFrame {
         setUndecorated(true);
         setResizable(false);
 
+        jPanel1 = new model.CustomeComponanets.RoundedPanel(50);
         jPanel1.setBackground(new java.awt.Color(0, 0, 0));
-        jPanel1.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 5));
+        jPanel1.setForeground(new java.awt.Color(0, 0, 0));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         pictureBox1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));

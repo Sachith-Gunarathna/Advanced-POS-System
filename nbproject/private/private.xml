@@ -3,10 +3,9 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/User/Documents/Advanced-POS-System/src/gui/Reports/Reports.java</file>
-            <file>file:/C:/Users/User/Documents/Advanced-POS-System/src/gui/Home/Dashboard.java</file>
-            <file>file:/C:/Users/User/Documents/Advanced-POS-System/src/gui/Settings/Settings.java</file>
-            <file>file:/C:/Users/User/Documents/Advanced-POS-System/src/gui/Home/Home.java</file>
+            <file>file:/C:/Users/User/Documents/Advanced-POS-System/src/gui/SignUpSignIn/SignUp.java</file>
+            <file>file:/C:/Users/User/Documents/Advanced-POS-System/src/gui/Invoice/Menu.java</file>
+            <file>file:/C:/Users/User/Documents/Advanced-POS-System/src/gui/SignUpSignIn/SignIn.java</file>
         </group>
     </open-files>
 </project-private>
