@@ -19,6 +19,14 @@ public class SignUp extends javax.swing.JFrame {
     public SignUp() {
         initComponents();
 
+        jTextField2.setOpaque(false);
+        jTextField3.setOpaque(false);
+        jTextField5.setOpaque(false);
+        jTextField6.setOpaque(false);
+
+        jPasswordField1.setOpaque(false);
+        jPasswordField1.setOpaque(false);
+
     }
 
     @SuppressWarnings("unchecked")
@@ -28,29 +36,7 @@ public class SignUp extends javax.swing.JFrame {
         jPanel1 = new javax.swing.JPanel();
         pictureBox1 = new model.CustomeComponanets.PictureBox();
         jLabel2 = new javax.swing.JLabel();
-        jLabel3 = new javax.swing.JLabel();
         jButton1 = new javax.swing.JButton();
-        pictureBox2 = new model.CustomeComponanets.PictureBox();
-        pictureBox4 = new model.CustomeComponanets.PictureBox();
-        pictureBox5 = new model.CustomeComponanets.PictureBox();
-        pictureBox6 = new model.CustomeComponanets.PictureBox();
-        pictureBox7 = new model.CustomeComponanets.PictureBox();
-        pictureBox8 = new model.CustomeComponanets.PictureBox();
-        pictureBox9 = new model.CustomeComponanets.PictureBox();
-        pictureBox10 = new model.CustomeComponanets.PictureBox();
-        pictureBox11 = new model.CustomeComponanets.PictureBox();
-        pictureBox12 = new model.CustomeComponanets.PictureBox();
-        pictureBox13 = new model.CustomeComponanets.PictureBox();
-        pictureBox14 = new model.CustomeComponanets.PictureBox();
-        pictureBox15 = new model.CustomeComponanets.PictureBox();
-        pictureBox16 = new model.CustomeComponanets.PictureBox();
-        pictureBox17 = new model.CustomeComponanets.PictureBox();
-        pictureBox18 = new model.CustomeComponanets.PictureBox();
-        pictureBox19 = new model.CustomeComponanets.PictureBox();
-        pictureBox20 = new model.CustomeComponanets.PictureBox();
-        pictureBox3 = new model.CustomeComponanets.PictureBox();
-        pictureBox21 = new model.CustomeComponanets.PictureBox();
-        pictureBox22 = new model.CustomeComponanets.PictureBox();
         jLabel7 = new javax.swing.JLabel();
         jTextField2 = new javax.swing.JTextField();
         jLabel8 = new javax.swing.JLabel();
@@ -69,12 +55,14 @@ public class SignUp extends javax.swing.JFrame {
         jLabel20 = new javax.swing.JLabel();
         jPasswordField1 = new javax.swing.JPasswordField();
         jPasswordField2 = new javax.swing.JPasswordField();
+        pictureBox2 = new model.CustomeComponanets.PictureBox();
+        pictureBox3 = new model.CustomeComponanets.PictureBox();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setUndecorated(true);
         setResizable(false);
 
-        jPanel1.setBackground(new java.awt.Color(255, 255, 255));
+        jPanel1.setBackground(new java.awt.Color(0, 0, 0));
         jPanel1.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 5));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
@@ -87,21 +75,15 @@ public class SignUp extends javax.swing.JFrame {
         });
         jPanel1.add(pictureBox1, new org.netbeans.lib.awtextra.AbsoluteConstraints(760, 10, 40, 40));
 
-        jLabel2.setFont(new java.awt.Font("Garamond", 1, 48)); // NOI18N
-        jLabel2.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel2.setFont(new java.awt.Font("Franklin Gothic Demi", 0, 40)); // NOI18N
+        jLabel2.setForeground(new java.awt.Color(255, 255, 255));
         jLabel2.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabel2.setText("SIGN UP");
-        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 20, 810, 50));
+        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 80, 810, 50));
 
-        jLabel3.setFont(new java.awt.Font("Franklin Gothic Demi", 0, 18)); // NOI18N
-        jLabel3.setForeground(new java.awt.Color(0, 0, 0));
-        jLabel3.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        jLabel3.setText("WELCOME TO COMPANY NAME ADMIN PANEL");
-        jPanel1.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 80, 810, 50));
-
-        jButton1.setBackground(new java.awt.Color(0, 0, 0));
+        jButton1.setBackground(new java.awt.Color(255, 255, 255));
         jButton1.setFont(new java.awt.Font("Franklin Gothic Demi", 0, 18)); // NOI18N
-        jButton1.setForeground(new java.awt.Color(255, 255, 255));
+        jButton1.setForeground(new java.awt.Color(0, 0, 0));
         jButton1.setText("REGISTER");
         jButton1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         jButton1.addActionListener(new java.awt.event.ActionListener() {
@@ -111,73 +93,9 @@ public class SignUp extends javax.swing.JFrame {
         });
         jPanel1.add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(320, 740, 160, 40));
 
-        pictureBox2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox2, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 750, 50, 50));
-
-        pictureBox4.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-flower-96.png"))); // NOI18N
-        jPanel1.add(pictureBox4, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 90, 90));
-
-        pictureBox5.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox5, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 770, 30, 30));
-
-        pictureBox6.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox6, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 780, 20, 20));
-
-        pictureBox7.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox7, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 770, 30, 30));
-
-        pictureBox8.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox8, new org.netbeans.lib.awtextra.AbsoluteConstraints(150, 750, 50, 50));
-
-        pictureBox9.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox9, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 780, 20, 20));
-
-        pictureBox10.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox10, new org.netbeans.lib.awtextra.AbsoluteConstraints(220, 760, 40, 40));
-
-        pictureBox11.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox11, new org.netbeans.lib.awtextra.AbsoluteConstraints(540, 770, 30, 30));
-
-        pictureBox12.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox12, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 780, 20, 20));
-
-        pictureBox13.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox13, new org.netbeans.lib.awtextra.AbsoluteConstraints(600, 770, 30, 30));
-
-        pictureBox14.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox14, new org.netbeans.lib.awtextra.AbsoluteConstraints(630, 750, 50, 50));
-
-        pictureBox15.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox15, new org.netbeans.lib.awtextra.AbsoluteConstraints(680, 780, 20, 20));
-
-        pictureBox16.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        jPanel1.add(pictureBox16, new org.netbeans.lib.awtextra.AbsoluteConstraints(700, 760, 40, 40));
-
-        pictureBox17.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-flower-100 (1).png"))); // NOI18N
-        jPanel1.add(pictureBox17, new org.netbeans.lib.awtextra.AbsoluteConstraints(670, 750, 40, 60));
-
-        pictureBox18.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-flower-100 (1).png"))); // NOI18N
-        jPanel1.add(pictureBox18, new org.netbeans.lib.awtextra.AbsoluteConstraints(190, 710, 60, 100));
-
-        pictureBox19.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-flower-100 (1).png"))); // NOI18N
-        jPanel1.add(pictureBox19, new org.netbeans.lib.awtextra.AbsoluteConstraints(550, 710, 60, 100));
-
-        pictureBox20.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-flower-100 (1).png"))); // NOI18N
-
-        pictureBox3.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-grass-100.png"))); // NOI18N
-        pictureBox20.add(pictureBox3);
-        pictureBox3.setBounds(20, 30, 50, 50);
-
-        jPanel1.add(pictureBox20, new org.netbeans.lib.awtextra.AbsoluteConstraints(730, 720, 70, 90));
-
-        pictureBox21.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-flower-100 (1).png"))); // NOI18N
-        jPanel1.add(pictureBox21, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 720, 60, 90));
-
-        pictureBox22.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-flower-100 (1).png"))); // NOI18N
-        jPanel1.add(pictureBox22, new org.netbeans.lib.awtextra.AbsoluteConstraints(90, 750, 40, 60));
-
+        jLabel7.setBackground(new java.awt.Color(255, 255, 255));
         jLabel7.setFont(new java.awt.Font("Franklin Gothic Demi", 0, 18)); // NOI18N
-        jLabel7.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel7.setForeground(new java.awt.Color(255, 255, 255));
         jLabel7.setText("FULL NAME");
         jPanel1.add(jLabel7, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 150, 780, 20));
 
@@ -188,13 +106,13 @@ public class SignUp extends javax.swing.JFrame {
         jPanel1.add(jTextField2, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 180, 770, 40));
 
         jLabel8.setFont(new java.awt.Font("Franklin Gothic Book", 0, 18)); // NOI18N
-        jLabel8.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel8.setForeground(new java.awt.Color(255, 255, 255));
         jLabel8.setText("-----------------------------------------------------------------------------------------------------------------------------------------------------------");
         jLabel8.setAlignmentY(0.0F);
         jPanel1.add(jLabel8, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 210, 780, 20));
 
         jLabel9.setFont(new java.awt.Font("Franklin Gothic Demi", 0, 18)); // NOI18N
-        jLabel9.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel9.setForeground(new java.awt.Color(255, 255, 255));
         jLabel9.setText("MOBILE NUMBER");
         jPanel1.add(jLabel9, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 240, 780, 20));
 
@@ -205,13 +123,13 @@ public class SignUp extends javax.swing.JFrame {
         jPanel1.add(jTextField3, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 270, 770, 40));
 
         jLabel10.setFont(new java.awt.Font("Franklin Gothic Book", 0, 18)); // NOI18N
-        jLabel10.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel10.setForeground(new java.awt.Color(255, 255, 255));
         jLabel10.setText("-----------------------------------------------------------------------------------------------------------------------------------------------------------");
         jLabel10.setAlignmentY(0.0F);
         jPanel1.add(jLabel10, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 300, 780, 20));
 
         jLabel13.setFont(new java.awt.Font("Franklin Gothic Demi", 0, 18)); // NOI18N
-        jLabel13.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel13.setForeground(new java.awt.Color(255, 255, 255));
         jLabel13.setText("USERNAME");
         jPanel1.add(jLabel13, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 330, 780, 20));
 
@@ -222,13 +140,13 @@ public class SignUp extends javax.swing.JFrame {
         jPanel1.add(jTextField5, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 360, 770, 40));
 
         jLabel14.setFont(new java.awt.Font("Franklin Gothic Book", 0, 18)); // NOI18N
-        jLabel14.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel14.setForeground(new java.awt.Color(255, 255, 255));
         jLabel14.setText("-----------------------------------------------------------------------------------------------------------------------------------------------------------");
         jLabel14.setAlignmentY(0.0F);
         jPanel1.add(jLabel14, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 390, 780, 20));
 
         jLabel15.setFont(new java.awt.Font("Franklin Gothic Demi", 0, 18)); // NOI18N
-        jLabel15.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel15.setForeground(new java.awt.Color(255, 255, 255));
         jLabel15.setText("EMAIL ADDRESS");
         jPanel1.add(jLabel15, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 420, 780, 20));
 
@@ -239,29 +157,29 @@ public class SignUp extends javax.swing.JFrame {
         jPanel1.add(jTextField6, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 450, 770, 40));
 
         jLabel16.setFont(new java.awt.Font("Franklin Gothic Book", 0, 18)); // NOI18N
-        jLabel16.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel16.setForeground(new java.awt.Color(255, 255, 255));
         jLabel16.setText("-----------------------------------------------------------------------------------------------------------------------------------------------------------");
         jLabel16.setAlignmentY(0.0F);
         jPanel1.add(jLabel16, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 480, 780, 20));
 
         jLabel17.setFont(new java.awt.Font("Franklin Gothic Demi", 0, 18)); // NOI18N
-        jLabel17.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel17.setForeground(new java.awt.Color(255, 255, 255));
         jLabel17.setText("PASSWORD");
         jPanel1.add(jLabel17, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 510, 780, 20));
 
         jLabel18.setFont(new java.awt.Font("Franklin Gothic Book", 0, 18)); // NOI18N
-        jLabel18.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel18.setForeground(new java.awt.Color(255, 255, 255));
         jLabel18.setText("-----------------------------------------------------------------------------------------------------------------------------------------------------------");
         jLabel18.setAlignmentY(0.0F);
         jPanel1.add(jLabel18, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 570, 780, 20));
 
         jLabel19.setFont(new java.awt.Font("Franklin Gothic Demi", 0, 18)); // NOI18N
-        jLabel19.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel19.setForeground(new java.awt.Color(255, 255, 255));
         jLabel19.setText("RE-ENTER PASSWORD");
         jPanel1.add(jLabel19, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 600, 780, 20));
 
         jLabel20.setFont(new java.awt.Font("Franklin Gothic Book", 0, 18)); // NOI18N
-        jLabel20.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel20.setForeground(new java.awt.Color(255, 255, 255));
         jLabel20.setText("-----------------------------------------------------------------------------------------------------------------------------------------------------------");
         jLabel20.setAlignmentY(0.0F);
         jPanel1.add(jLabel20, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 660, 780, 20));
@@ -278,6 +196,12 @@ public class SignUp extends javax.swing.JFrame {
         jPasswordField2.setBorder(null);
         jPanel1.add(jPasswordField2, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 630, 780, 40));
 
+        pictureBox2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/logo2.png"))); // NOI18N
+        jPanel1.add(pictureBox2, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 10, 230, 60));
+
+        pictureBox3.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/Dynamic-Area.png"))); // NOI18N
+        jPanel1.add(pictureBox3, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 120, 810, 680));
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
@@ -286,7 +210,7 @@ public class SignUp extends javax.swing.JFrame {
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, 805, Short.MAX_VALUE)
+            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, 805, Short.MAX_VALUE)
         );
 
         setSize(new java.awt.Dimension(812, 805));
@@ -338,7 +262,7 @@ public class SignUp extends javax.swing.JFrame {
             if (criteria.list().isEmpty()) {
 
                 Notifications.getInstance().show(Notifications.Type.WARNING, "Username allready exists. please re-enter!");
-                
+
             } else {
 
                 int Active_Status = 1;
@@ -394,7 +318,6 @@ public class SignUp extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel19;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel20;
-    private javax.swing.JLabel jLabel3;
     private javax.swing.JLabel jLabel7;
     private javax.swing.JLabel jLabel8;
     private javax.swing.JLabel jLabel9;
@@ -406,26 +329,7 @@ public class SignUp extends javax.swing.JFrame {
     private javax.swing.JTextField jTextField5;
     private javax.swing.JTextField jTextField6;
     private model.CustomeComponanets.PictureBox pictureBox1;
-    private model.CustomeComponanets.PictureBox pictureBox10;
-    private model.CustomeComponanets.PictureBox pictureBox11;
-    private model.CustomeComponanets.PictureBox pictureBox12;
-    private model.CustomeComponanets.PictureBox pictureBox13;
-    private model.CustomeComponanets.PictureBox pictureBox14;
-    private model.CustomeComponanets.PictureBox pictureBox15;
-    private model.CustomeComponanets.PictureBox pictureBox16;
-    private model.CustomeComponanets.PictureBox pictureBox17;
-    private model.CustomeComponanets.PictureBox pictureBox18;
-    private model.CustomeComponanets.PictureBox pictureBox19;
     private model.CustomeComponanets.PictureBox pictureBox2;
-    private model.CustomeComponanets.PictureBox pictureBox20;
-    private model.CustomeComponanets.PictureBox pictureBox21;
-    private model.CustomeComponanets.PictureBox pictureBox22;
     private model.CustomeComponanets.PictureBox pictureBox3;
-    private model.CustomeComponanets.PictureBox pictureBox4;
-    private model.CustomeComponanets.PictureBox pictureBox5;
-    private model.CustomeComponanets.PictureBox pictureBox6;
-    private model.CustomeComponanets.PictureBox pictureBox7;
-    private model.CustomeComponanets.PictureBox pictureBox8;
-    private model.CustomeComponanets.PictureBox pictureBox9;
     // End of variables declaration//GEN-END:variables
 }
