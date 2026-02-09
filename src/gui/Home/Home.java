@@ -18,12 +18,13 @@ import java.util.Date;
 import java.util.GregorianCalendar;
 import javax.swing.BorderFactory;
 import javax.swing.JOptionPane;
+import model.CustomeComponanets.RoundedPanel;
 
 public class Home extends javax.swing.JFrame {
 
     public int getDOCUMRNT_TYPE_ID() {
         return DOCUMRNT_TYPE_ID;
-        
+
     }
 
     public void setDOCUMRNT_TYPE_ID(int DOCUMRNT_TYPE_ID) {
@@ -42,6 +43,12 @@ public class Home extends javax.swing.JFrame {
     }
 
     private void loadComponanets() {
+
+        RoundedPanel mainFrame = new RoundedPanel(30);
+        DASHBOARD.setBackground(Color.WHITE);
+        mainFrame.setBounds(50, 50, 200, 100);
+
+        mainFrame.add(DASHBOARD);
 
         LocalTime currentTime = LocalTime.now();
 
@@ -84,7 +91,7 @@ public class Home extends javax.swing.JFrame {
         docText.setForeground(new Color(72, 143, 254));
         doc2.setVisible(true);
         doc1.setVisible(false);
-        DOCUMENT.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+//        DOCUMENT.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
 
         dhbText.setForeground(Color.WHITE);
         dhb1.setVisible(true);
@@ -131,7 +138,7 @@ public class Home extends javax.swing.JFrame {
         };
         clock.start();
     }
-    
+
     @SuppressWarnings("unchecked")
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
@@ -208,7 +215,7 @@ public class Home extends javax.swing.JFrame {
         jPanel2.add(pictureBox2, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 50, 200, 50));
 
         DASHBOARD.setBackground(new java.awt.Color(51, 51, 51));
-        DASHBOARD.setBorder(javax.swing.BorderFactory.createMatteBorder(2, 0, 2, 0, new java.awt.Color(72, 143, 254)));
+        DASHBOARD.setOpaque(false);
         DASHBOARD.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
                 DASHBOARDMouseClicked(evt);
