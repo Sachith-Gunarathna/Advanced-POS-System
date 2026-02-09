@@ -16,9 +16,7 @@ import java.time.LocalTime;
 import java.util.Calendar;
 import java.util.Date;
 import java.util.GregorianCalendar;
-import javax.swing.BorderFactory;
 import javax.swing.JOptionPane;
-import model.CustomeComponanets.RoundedPanel;
 
 public class Home extends javax.swing.JFrame {
 
@@ -38,18 +36,12 @@ public class Home extends javax.swing.JFrame {
         PUBLIC_USERNAME = username;
 
         initComponents();
+        setBackground(new Color(0,0,0,0));
         loadComponanets();
 
     }
 
     private void loadComponanets() {
-
-        RoundedPanel mainFrame = new RoundedPanel(30);
-        DASHBOARD.setBackground(Color.WHITE);
-        mainFrame.setBounds(50, 50, 200, 100);
-
-        mainFrame.add(DASHBOARD);
-
         LocalTime currentTime = LocalTime.now();
 
         int hour = currentTime.getHour();
@@ -193,19 +185,23 @@ public class Home extends javax.swing.JFrame {
         pictureBox4 = new model.CustomeComponanets.PictureBox();
         jLabel9 = new javax.swing.JLabel();
         jLabel10 = new javax.swing.JLabel();
-        pictureBox5 = new model.CustomeComponanets.PictureBox();
-        jLabel11 = new javax.swing.JLabel();
-        jLabel12 = new javax.swing.JLabel();
         pictureBox6 = new model.CustomeComponanets.PictureBox();
         jLabel13 = new javax.swing.JLabel();
         TimeLable = new javax.swing.JLabel();
         DateLable = new javax.swing.JLabel();
         pictureBox7 = new model.CustomeComponanets.PictureBox();
+        jLabel12 = new javax.swing.JLabel();
+        jLabel11 = new javax.swing.JLabel();
+        jLabel14 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setBackground(new java.awt.Color(0, 0, 0));
         setUndecorated(true);
 
-        jPanel1.setBackground(new java.awt.Color(255, 255, 255));
+        jPanel1 = new model.CustomeComponanets.RoundedPanel(50);
+        jPanel1.setBackground(new java.awt.Color(0, 0, 0));
+        jPanel1.setForeground(new java.awt.Color(0, 0, 0));
+        jPanel1.setOpaque(false);
 
         jPanel2.setBackground(new java.awt.Color(0, 0, 0));
         jPanel2.setForeground(new java.awt.Color(255, 255, 255));
@@ -214,6 +210,7 @@ public class Home extends javax.swing.JFrame {
         pictureBox2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/logo2.png"))); // NOI18N
         jPanel2.add(pictureBox2, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 50, 200, 50));
 
+        DASHBOARD = new model.CustomeComponanets.RoundedPanel(30);
         DASHBOARD.setBackground(new java.awt.Color(51, 51, 51));
         DASHBOARD.setOpaque(false);
         DASHBOARD.addMouseListener(new java.awt.event.MouseAdapter() {
@@ -228,7 +225,7 @@ public class Home extends javax.swing.JFrame {
         dhbText.setForeground(new java.awt.Color(72, 143, 254));
         dhbText.setText("DASHBOARD");
         dhbText.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
-        DASHBOARD.add(dhbText, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 0, 150, 60));
+        DASHBOARD.add(dhbText, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 0, 150, 50));
 
         dhb1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         dhb1.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-dashboard-45.png"))); // NOI18N
@@ -238,9 +235,11 @@ public class Home extends javax.swing.JFrame {
         dhb2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-dashboard-gauge-45.png"))); // NOI18N
         DASHBOARD.add(dhb2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 70, 60));
 
-        jPanel2.add(DASHBOARD, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 160, 220, 60));
+        jPanel2.add(DASHBOARD, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 160, 220, 60));
 
+        DOCUMENT = new model.CustomeComponanets.RoundedPanel(30);
         DOCUMENT.setBackground(new java.awt.Color(51, 51, 51));
+        DOCUMENT.setOpaque(false);
         DOCUMENT.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
                 DOCUMENTMouseClicked(evt);
@@ -263,8 +262,9 @@ public class Home extends javax.swing.JFrame {
         doc2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-document-45 (1).png"))); // NOI18N
         DOCUMENT.add(doc2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 70, 60));
 
-        jPanel2.add(DOCUMENT, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 230, 220, 60));
+        jPanel2.add(DOCUMENT, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 230, 220, 60));
 
+        PRODUCT = new model.CustomeComponanets.RoundedPanel(30);
         PRODUCT.setBackground(new java.awt.Color(51, 51, 51));
         PRODUCT.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -288,8 +288,9 @@ public class Home extends javax.swing.JFrame {
         PM2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-product-45.png"))); // NOI18N
         PRODUCT.add(PM2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 70, 60));
 
-        jPanel2.add(PRODUCT, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 300, 220, 60));
+        jPanel2.add(PRODUCT, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 300, 220, 60));
 
+        PRICE_LIST = new model.CustomeComponanets.RoundedPanel(30);
         PRICE_LIST.setBackground(new java.awt.Color(51, 51, 51));
         PRICE_LIST.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -313,8 +314,9 @@ public class Home extends javax.swing.JFrame {
         plText.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         PRICE_LIST.add(plText, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 0, 150, 60));
 
-        jPanel2.add(PRICE_LIST, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 370, 220, 60));
+        jPanel2.add(PRICE_LIST, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 370, 220, 60));
 
+        STOCK = new model.CustomeComponanets.RoundedPanel(30);
         STOCK.setBackground(new java.awt.Color(51, 51, 51));
         STOCK.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -338,8 +340,9 @@ public class Home extends javax.swing.JFrame {
         stmText.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
         STOCK.add(stmText, new org.netbeans.lib.awtextra.AbsoluteConstraints(70, 0, 150, 60));
 
-        jPanel2.add(STOCK, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 440, 220, 60));
+        jPanel2.add(STOCK, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 440, 220, 60));
 
+        REPORTS = new model.CustomeComponanets.RoundedPanel(30);
         REPORTS.setBackground(new java.awt.Color(51, 51, 51));
         REPORTS.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -363,8 +366,9 @@ public class Home extends javax.swing.JFrame {
         RP2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-report-45.png"))); // NOI18N
         REPORTS.add(RP2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 70, 60));
 
-        jPanel2.add(REPORTS, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 510, 220, 60));
+        jPanel2.add(REPORTS, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 510, 220, 60));
 
+        CUSTOMER_SUPPLIERS = new model.CustomeComponanets.RoundedPanel(30);
         CUSTOMER_SUPPLIERS.setBackground(new java.awt.Color(51, 51, 51));
         CUSTOMER_SUPPLIERS.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -388,8 +392,9 @@ public class Home extends javax.swing.JFrame {
         CM2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-user-45.png"))); // NOI18N
         CUSTOMER_SUPPLIERS.add(CM2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 70, 60));
 
-        jPanel2.add(CUSTOMER_SUPPLIERS, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 580, 220, 60));
+        jPanel2.add(CUSTOMER_SUPPLIERS, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 580, 220, 60));
 
+        PROMOTION = new model.CustomeComponanets.RoundedPanel(30);
         PROMOTION.setBackground(new java.awt.Color(51, 51, 51));
         PROMOTION.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -413,8 +418,9 @@ public class Home extends javax.swing.JFrame {
         PRO2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-love-45 (1).png"))); // NOI18N
         PROMOTION.add(PRO2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 70, 60));
 
-        jPanel2.add(PROMOTION, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 650, 220, -1));
+        jPanel2.add(PROMOTION, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 650, 220, -1));
 
+        USER_SECURITY = new model.CustomeComponanets.RoundedPanel(30);
         USER_SECURITY.setBackground(new java.awt.Color(51, 51, 51));
         USER_SECURITY.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -438,8 +444,9 @@ public class Home extends javax.swing.JFrame {
         US2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-key-45 (1).png"))); // NOI18N
         USER_SECURITY.add(US2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 70, 60));
 
-        jPanel2.add(USER_SECURITY, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 720, 220, 60));
+        jPanel2.add(USER_SECURITY, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 720, 220, 60));
 
+        SETTINGS = new model.CustomeComponanets.RoundedPanel(30);
         SETTINGS.setBackground(new java.awt.Color(51, 51, 51));
         SETTINGS.addMouseListener(new java.awt.event.MouseAdapter() {
             public void mouseClicked(java.awt.event.MouseEvent evt) {
@@ -463,20 +470,23 @@ public class Home extends javax.swing.JFrame {
         SE2.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-settings-45.png"))); // NOI18N
         SETTINGS.add(SE2, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 70, 60));
 
-        jPanel2.add(SETTINGS, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 790, 220, 60));
+        jPanel2.add(SETTINGS, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 790, 220, 60));
 
         jPanel3.setBackground(new java.awt.Color(0, 0, 0));
+        jPanel3.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         javax.swing.GroupLayout jDesktopPane1Layout = new javax.swing.GroupLayout(jDesktopPane1);
         jDesktopPane1.setLayout(jDesktopPane1Layout);
         jDesktopPane1Layout.setHorizontalGroup(
             jDesktopPane1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 1341, Short.MAX_VALUE)
+            .addGap(0, 0, Short.MAX_VALUE)
         );
         jDesktopPane1Layout.setVerticalGroup(
             jDesktopPane1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGap(0, 768, Short.MAX_VALUE)
         );
+
+        jPanel3.add(jDesktopPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(6, 82, 1306, -1));
 
         pictureBox1.setToolTipText("Close");
         pictureBox1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
@@ -486,6 +496,7 @@ public class Home extends javax.swing.JFrame {
                 pictureBox1MouseClicked(evt);
             }
         });
+        jPanel3.add(pictureBox1, new org.netbeans.lib.awtextra.AbsoluteConstraints(1282, 6, 30, 30));
 
         panelRound1.setBackground(new java.awt.Color(255, 255, 255));
         panelRound1.setPreferredSize(new java.awt.Dimension(1260, 50));
@@ -503,16 +514,6 @@ public class Home extends javax.swing.JFrame {
         jLabel10.setFont(new java.awt.Font("Lucida Fax", 1, 14)); // NOI18N
         jLabel10.setForeground(new java.awt.Color(0, 0, 0));
         jLabel10.setText("DASHBOARD");
-
-        pictureBox5.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-user-32.png"))); // NOI18N
-
-        jLabel11.setFont(new java.awt.Font("Lucida Fax", 1, 14)); // NOI18N
-        jLabel11.setForeground(new java.awt.Color(0, 0, 0));
-        jLabel11.setText("WELCOME BACK");
-
-        jLabel12.setFont(new java.awt.Font("Lucida Fax", 1, 14)); // NOI18N
-        jLabel12.setForeground(new java.awt.Color(0, 0, 0));
-        jLabel12.setText("SACHITH GUNRATHNA");
 
         pictureBox6.setImage(new javax.swing.ImageIcon(getClass().getResource("/resources/Images/icons8-clock-24.png"))); // NOI18N
 
@@ -541,13 +542,7 @@ public class Home extends javax.swing.JFrame {
                 .addComponent(jLabel9)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(jLabel10, javax.swing.GroupLayout.PREFERRED_SIZE, 227, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(59, 59, 59)
-                .addComponent(pictureBox5, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel11)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel12, javax.swing.GroupLayout.PREFERRED_SIZE, 302, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 28, Short.MAX_VALUE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(pictureBox6, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addGroup(panelRound1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -582,48 +577,26 @@ public class Home extends javax.swing.JFrame {
                                     .addGroup(panelRound1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                                         .addComponent(TimeLable)
                                         .addComponent(DateLable))))
-                            .addComponent(pictureBox6, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addGroup(panelRound1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                .addGroup(panelRound1Layout.createSequentialGroup()
-                                    .addGap(11, 11, 11)
-                                    .addGroup(panelRound1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                                        .addComponent(jLabel11)
-                                        .addComponent(jLabel12))
-                                    .addGap(12, 12, 12))
-                                .addComponent(pictureBox5, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)))))
+                            .addComponent(pictureBox6, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE))))
                 .addContainerGap())
         );
 
-        javax.swing.GroupLayout jPanel3Layout = new javax.swing.GroupLayout(jPanel3);
-        jPanel3.setLayout(jPanel3Layout);
-        jPanel3Layout.setHorizontalGroup(
-            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(jPanel3Layout.createSequentialGroup()
-                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel3Layout.createSequentialGroup()
-                        .addContainerGap()
-                        .addComponent(jDesktopPane1))
-                    .addGroup(jPanel3Layout.createSequentialGroup()
-                        .addGap(16, 16, 16)
-                        .addComponent(panelRound1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addComponent(pictureBox1, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addContainerGap())
-        );
-        jPanel3Layout.setVerticalGroup(
-            jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel3Layout.createSequentialGroup()
-                .addContainerGap()
-                .addGroup(jPanel3Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addGroup(jPanel3Layout.createSequentialGroup()
-                        .addComponent(pictureBox1, javax.swing.GroupLayout.PREFERRED_SIZE, 30, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(46, 46, 46))
-                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel3Layout.createSequentialGroup()
-                        .addComponent(panelRound1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(18, 18, 18)))
-                .addComponent(jDesktopPane1)
-                .addContainerGap())
-        );
+        jPanel3.add(panelRound1, new org.netbeans.lib.awtextra.AbsoluteConstraints(600, 10, 660, -1));
+
+        jLabel12.setFont(new java.awt.Font("Lucida Fax", 1, 20)); // NOI18N
+        jLabel12.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel12.setText("SACHITH GUNRATHNA");
+        jPanel3.add(jLabel12, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 10, 380, 30));
+
+        jLabel11.setFont(new java.awt.Font("SansSerif", 0, 12)); // NOI18N
+        jLabel11.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel11.setText("Here's what happening in your store");
+        jPanel3.add(jLabel11, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 40, 440, 30));
+
+        jLabel14.setFont(new java.awt.Font("Lucida Fax", 1, 20)); // NOI18N
+        jLabel14.setForeground(new java.awt.Color(255, 255, 255));
+        jLabel14.setText("WELCOME BACK, ");
+        jPanel3.add(jLabel14, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 10, -1, 30));
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -631,10 +604,10 @@ public class Home extends javax.swing.JFrame {
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
                 .addContainerGap()
-                .addComponent(jPanel2, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(jPanel2, javax.swing.GroupLayout.PREFERRED_SIZE, 242, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jPanel3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addContainerGap())
+                .addComponent(jPanel3, javax.swing.GroupLayout.PREFERRED_SIZE, 1323, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -657,7 +630,7 @@ public class Home extends javax.swing.JFrame {
             .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
 
-        setSize(new java.awt.Dimension(1591, 868));
+        setSize(new java.awt.Dimension(1583, 868));
         setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
 
@@ -673,52 +646,52 @@ public class Home extends javax.swing.JFrame {
         dhbText.setForeground(new Color(72, 143, 254));
         dhb2.setVisible(true);
         dhb1.setVisible(false);
-        DASHBOARD.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+        DASHBOARD.setForeground(new Color(72, 143, 254));
 
         docText.setForeground(Color.WHITE);
         doc1.setVisible(true);
         doc2.setVisible(false);
-        DOCUMENT.setBorder(null);
+        DOCUMENT.setForeground(Color.WHITE);
 
         pmText.setForeground(Color.WHITE);
         PM1.setVisible(true);
         PM2.setVisible(false);
-        PRODUCT.setBorder(null);
+        PRODUCT.setForeground(Color.WHITE);
 
         plText.setForeground(Color.WHITE);
         PL1.setVisible(true);
         PL2.setVisible(false);
-        PRICE_LIST.setBorder(null);
+        PRICE_LIST.setForeground(Color.WHITE);
 
         stmText.setForeground(Color.WHITE);
         STM1.setVisible(true);
         STM2.setVisible(false);
-        STOCK.setBorder(null);
+        STOCK.setForeground(Color.WHITE);
 
         rpText.setForeground(Color.WHITE);
         RP1.setVisible(true);
         RP2.setVisible(false);
-        REPORTS.setBorder(null);
+        REPORTS.setForeground(Color.WHITE);
 
         cmText.setForeground(Color.WHITE);
         CM1.setVisible(true);
         CM2.setVisible(false);
-        CUSTOMER_SUPPLIERS.setBorder(null);
+        CUSTOMER_SUPPLIERS.setForeground(Color.WHITE);
 
         proText.setForeground(Color.WHITE);
         PRO1.setVisible(true);
         PRO2.setVisible(false);
-        PROMOTION.setBorder(null);
+        PROMOTION.setForeground(Color.WHITE);
 
         usText.setForeground(Color.WHITE);
         US1.setVisible(true);
         US2.setVisible(false);
-        USER_SECURITY.setBorder(null);
+        USER_SECURITY.setForeground(Color.WHITE);
 
         seText.setForeground(Color.WHITE);
         SE1.setVisible(true);
         SE2.setVisible(false);
-        SETTINGS.setBorder(null);
+        SETTINGS.setForeground(Color.WHITE);
 
         jLabel10.setText("DASHBOARD");
         jDesktopPane1.removeAll();
@@ -731,52 +704,52 @@ public class Home extends javax.swing.JFrame {
         docText.setForeground(new Color(72, 143, 254));
         doc2.setVisible(true);
         doc1.setVisible(false);
-        DOCUMENT.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+        DOCUMENT.setForeground(new Color(72, 143, 254));
 
         dhbText.setForeground(Color.WHITE);
         dhb1.setVisible(true);
         dhb2.setVisible(false);
-        DASHBOARD.setBorder(null);
+        DASHBOARD.setForeground(Color.WHITE);
 
         pmText.setForeground(Color.WHITE);
         PM1.setVisible(true);
         PM2.setVisible(false);
-        PRODUCT.setBorder(null);
+        PRODUCT.setForeground(Color.WHITE);
 
         plText.setForeground(Color.WHITE);
         PL1.setVisible(true);
         PL2.setVisible(false);
-        PRICE_LIST.setBorder(null);
+        PRICE_LIST.setForeground(Color.WHITE);
 
         stmText.setForeground(Color.WHITE);
         STM1.setVisible(true);
         STM2.setVisible(false);
-        STOCK.setBorder(null);
+        STOCK.setForeground(Color.WHITE);
 
         rpText.setForeground(Color.WHITE);
         RP1.setVisible(true);
         RP2.setVisible(false);
-        REPORTS.setBorder(null);
+        REPORTS.setForeground(Color.WHITE);
 
         cmText.setForeground(Color.WHITE);
         CM1.setVisible(true);
         CM2.setVisible(false);
-        CUSTOMER_SUPPLIERS.setBorder(null);
+        CUSTOMER_SUPPLIERS.setForeground(Color.WHITE);
 
         proText.setForeground(Color.WHITE);
         PRO1.setVisible(true);
         PRO2.setVisible(false);
-        PROMOTION.setBorder(null);
+        PROMOTION.setForeground(Color.WHITE);
 
         usText.setForeground(Color.WHITE);
         US1.setVisible(true);
         US2.setVisible(false);
-        USER_SECURITY.setBorder(null);
+        USER_SECURITY.setForeground(Color.WHITE);
 
         seText.setForeground(Color.WHITE);
         SE1.setVisible(true);
         SE2.setVisible(false);
-        SETTINGS.setBorder(null);
+        SETTINGS.setForeground(Color.WHITE);
 
         jLabel10.setText("DOCUMENT");
         jDesktopPane1.removeAll();
@@ -788,52 +761,52 @@ public class Home extends javax.swing.JFrame {
         pmText.setForeground(new Color(72, 143, 254));
         PM2.setVisible(true);
         PM1.setVisible(false);
-        PRODUCT.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+        PRODUCT.setForeground(new Color(72, 143, 254));
 
         docText.setForeground(Color.WHITE);
         doc1.setVisible(true);
         doc2.setVisible(false);
-        DOCUMENT.setBorder(null);
+        DOCUMENT.setForeground(Color.WHITE);
 
         dhbText.setForeground(Color.WHITE);
         dhb1.setVisible(true);
         dhb2.setVisible(false);
-        DASHBOARD.setBorder(null);
+        DASHBOARD.setForeground(Color.WHITE);
 
         plText.setForeground(Color.WHITE);
         PL1.setVisible(true);
         PL2.setVisible(false);
-        PRICE_LIST.setBorder(null);
+        PRICE_LIST.setForeground(Color.WHITE);
 
         stmText.setForeground(Color.WHITE);
         STM1.setVisible(true);
         STM2.setVisible(false);
-        STOCK.setBorder(null);
+        STOCK.setForeground(Color.WHITE);
 
         rpText.setForeground(Color.WHITE);
         RP1.setVisible(true);
         RP2.setVisible(false);
-        REPORTS.setBorder(null);
+        REPORTS.setForeground(Color.WHITE);
 
         cmText.setForeground(Color.WHITE);
         CM1.setVisible(true);
         CM2.setVisible(false);
-        CUSTOMER_SUPPLIERS.setBorder(null);
+        CUSTOMER_SUPPLIERS.setForeground(Color.WHITE);
 
         proText.setForeground(Color.WHITE);
         PRO1.setVisible(true);
         PRO2.setVisible(false);
-        PROMOTION.setBorder(null);
+        PROMOTION.setForeground(Color.WHITE);
 
         usText.setForeground(Color.WHITE);
         US1.setVisible(true);
         US2.setVisible(false);
-        USER_SECURITY.setBorder(null);
+        USER_SECURITY.setForeground(Color.WHITE);
 
         seText.setForeground(Color.WHITE);
         SE1.setVisible(true);
         SE2.setVisible(false);
-        SETTINGS.setBorder(null);
+        SETTINGS.setForeground(Color.WHITE);
 
         jLabel10.setText("PRODUCT");
         jDesktopPane1.removeAll();
@@ -846,52 +819,52 @@ public class Home extends javax.swing.JFrame {
         plText.setForeground(new Color(72, 143, 254));
         PL2.setVisible(true);
         PL1.setVisible(false);
-        PRICE_LIST.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+        PRICE_LIST.setForeground(new Color(72, 143, 254));
 
         pmText.setForeground(Color.WHITE);
         PM1.setVisible(true);
         PM2.setVisible(false);
-        PRODUCT.setBorder(null);
+        PRODUCT.setForeground(Color.WHITE);
 
         docText.setForeground(Color.WHITE);
         doc1.setVisible(true);
         doc2.setVisible(false);
-        DOCUMENT.setBorder(null);
+        DOCUMENT.setForeground(Color.WHITE);
 
         dhbText.setForeground(Color.WHITE);
         dhb1.setVisible(true);
         dhb2.setVisible(false);
-        DASHBOARD.setBorder(null);
+        DASHBOARD.setForeground(Color.WHITE);
 
         stmText.setForeground(Color.WHITE);
         STM1.setVisible(true);
         STM2.setVisible(false);
-        STOCK.setBorder(null);
+        STOCK.setForeground(Color.WHITE);
 
         rpText.setForeground(Color.WHITE);
         RP1.setVisible(true);
         RP2.setVisible(false);
-        REPORTS.setBorder(null);
+        REPORTS.setForeground(Color.WHITE);
 
         cmText.setForeground(Color.WHITE);
         CM1.setVisible(true);
         CM2.setVisible(false);
-        CUSTOMER_SUPPLIERS.setBorder(null);
+        CUSTOMER_SUPPLIERS.setForeground(Color.WHITE);
 
         proText.setForeground(Color.WHITE);
         PRO1.setVisible(true);
         PRO2.setVisible(false);
-        PROMOTION.setBorder(null);
+        PROMOTION.setForeground(Color.WHITE);
 
         usText.setForeground(Color.WHITE);
         US1.setVisible(true);
         US2.setVisible(false);
-        USER_SECURITY.setBorder(null);
+        USER_SECURITY.setForeground(Color.WHITE);
 
         seText.setForeground(Color.WHITE);
         SE1.setVisible(true);
         SE2.setVisible(false);
-        SETTINGS.setBorder(null);
+        SETTINGS.setForeground(Color.WHITE);
 
         jLabel10.setText("PRICE LIST");
         jDesktopPane1.removeAll();
@@ -904,52 +877,52 @@ public class Home extends javax.swing.JFrame {
         dhbText.setForeground(Color.WHITE);
         dhb1.setVisible(true);
         dhb2.setVisible(false);
-        DASHBOARD.setBorder(null);
+        DASHBOARD.setForeground(Color.WHITE);
 
         docText.setForeground(Color.WHITE);
         doc1.setVisible(true);
         doc2.setVisible(false);
-        DOCUMENT.setBorder(null);
+        DOCUMENT.setForeground(Color.WHITE);
 
         pmText.setForeground(Color.WHITE);
         PM1.setVisible(true);
         PM2.setVisible(false);
-        PRODUCT.setBorder(null);
+        PRODUCT.setForeground(Color.WHITE);
 
         plText.setForeground(Color.WHITE);
         PL1.setVisible(true);
         PL2.setVisible(false);
-        PRICE_LIST.setBorder(null);
+        PRICE_LIST.setForeground(Color.WHITE);
 
         stmText.setForeground(new Color(72, 143, 254));
         STM2.setVisible(true);
         STM1.setVisible(false);
-        STOCK.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+        STOCK.setForeground(new Color(72, 143, 254));
 
         rpText.setForeground(Color.WHITE);
         RP1.setVisible(true);
         RP2.setVisible(false);
-        REPORTS.setBorder(null);
+        REPORTS.setForeground(Color.WHITE);
 
         cmText.setForeground(Color.WHITE);
         CM1.setVisible(true);
         CM2.setVisible(false);
-        CUSTOMER_SUPPLIERS.setBorder(null);
+        CUSTOMER_SUPPLIERS.setForeground(Color.WHITE);
 
         proText.setForeground(Color.WHITE);
         PRO1.setVisible(true);
         PRO2.setVisible(false);
-        PROMOTION.setBorder(null);
+        PROMOTION.setForeground(Color.WHITE);
 
         usText.setForeground(Color.WHITE);
         US1.setVisible(true);
         US2.setVisible(false);
-        USER_SECURITY.setBorder(null);
+        USER_SECURITY.setForeground(Color.WHITE);
 
         seText.setForeground(Color.WHITE);
         SE1.setVisible(true);
         SE2.setVisible(false);
-        SETTINGS.setBorder(null);
+        SETTINGS.setForeground(Color.WHITE);
 
         jLabel10.setText("STOCK");
         jDesktopPane1.removeAll();
@@ -962,52 +935,52 @@ public class Home extends javax.swing.JFrame {
         dhbText.setForeground(Color.WHITE);
         dhb1.setVisible(true);
         dhb2.setVisible(false);
-        DASHBOARD.setBorder(null);
+        DASHBOARD.setForeground(Color.WHITE);
 
         docText.setForeground(Color.WHITE);
         doc1.setVisible(true);
         doc2.setVisible(false);
-        DOCUMENT.setBorder(null);
+        DOCUMENT.setForeground(Color.WHITE);
 
         pmText.setForeground(Color.WHITE);
         PM1.setVisible(true);
         PM2.setVisible(false);
-        PRODUCT.setBorder(null);
+        PRODUCT.setForeground(Color.WHITE);
 
         plText.setForeground(Color.WHITE);
         PL1.setVisible(true);
         PL2.setVisible(false);
-        PRICE_LIST.setBorder(null);
+        PRICE_LIST.setForeground(Color.WHITE);
 
         stmText.setForeground(Color.WHITE);
         STM1.setVisible(true);
         STM2.setVisible(false);
-        STOCK.setBorder(null);
+        STOCK.setForeground(Color.WHITE);
 
         rpText.setForeground(new Color(72, 143, 254));
         RP2.setVisible(true);
         RP1.setVisible(false);
-        REPORTS.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+        REPORTS.setForeground(new Color(72, 143, 254));
 
         cmText.setForeground(Color.WHITE);
         CM1.setVisible(true);
         CM2.setVisible(false);
-        CUSTOMER_SUPPLIERS.setBorder(null);
+        CUSTOMER_SUPPLIERS.setForeground(Color.WHITE);
 
         proText.setForeground(Color.WHITE);
         PRO1.setVisible(true);
         PRO2.setVisible(false);
-        PROMOTION.setBorder(null);
+        PROMOTION.setForeground(Color.WHITE);
 
         usText.setForeground(Color.WHITE);
         US1.setVisible(true);
         US2.setVisible(false);
-        USER_SECURITY.setBorder(null);
+        USER_SECURITY.setForeground(Color.WHITE);
 
         seText.setForeground(Color.WHITE);
         SE1.setVisible(true);
         SE2.setVisible(false);
-        SETTINGS.setBorder(null);
+        SETTINGS.setForeground(Color.WHITE);
 
         jLabel10.setText("REPORT");
         jDesktopPane1.removeAll();
@@ -1020,52 +993,52 @@ public class Home extends javax.swing.JFrame {
         dhbText.setForeground(Color.WHITE);
         dhb1.setVisible(true);
         dhb2.setVisible(false);
-        DASHBOARD.setBorder(null);
+        DASHBOARD.setForeground(Color.WHITE);
 
         docText.setForeground(Color.WHITE);
         doc1.setVisible(true);
         doc2.setVisible(false);
-        DOCUMENT.setBorder(null);
+        DOCUMENT.setForeground(Color.WHITE);
 
         pmText.setForeground(Color.WHITE);
         PM1.setVisible(true);
         PM2.setVisible(false);
-        PRODUCT.setBorder(null);
+        PRODUCT.setForeground(Color.WHITE);
 
         plText.setForeground(Color.WHITE);
         PL1.setVisible(true);
         PL2.setVisible(false);
-        PRICE_LIST.setBorder(null);
+        PRICE_LIST.setForeground(Color.WHITE);
 
         stmText.setForeground(Color.WHITE);
         STM1.setVisible(true);
         STM2.setVisible(false);
-        STOCK.setBorder(null);
+        STOCK.setForeground(Color.WHITE);
 
         rpText.setForeground(Color.WHITE);
         RP1.setVisible(true);
         RP2.setVisible(false);
-        REPORTS.setBorder(null);
+        REPORTS.setForeground(Color.WHITE);
 
         cmText.setForeground(new Color(72, 143, 254));
         CM2.setVisible(true);
         CM1.setVisible(false);
-        CUSTOMER_SUPPLIERS.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+        CUSTOMER_SUPPLIERS.setForeground(new Color(72, 143, 254));
 
         proText.setForeground(Color.WHITE);
         PRO1.setVisible(true);
         PRO2.setVisible(false);
-        PROMOTION.setBorder(null);
+        PROMOTION.setForeground(Color.WHITE);
 
         usText.setForeground(Color.WHITE);
         US1.setVisible(true);
         US2.setVisible(false);
-        USER_SECURITY.setBorder(null);
+        USER_SECURITY.setForeground(Color.WHITE);
 
         seText.setForeground(Color.WHITE);
         SE1.setVisible(true);
         SE2.setVisible(false);
-        SETTINGS.setBorder(null);
+        SETTINGS.setForeground(Color.WHITE);
 
         jLabel10.setText("CUSTOMER & SUPPLIERS");
         jDesktopPane1.removeAll();
@@ -1078,52 +1051,52 @@ public class Home extends javax.swing.JFrame {
         dhbText.setForeground(Color.WHITE);
         dhb1.setVisible(true);
         dhb2.setVisible(false);
-        DASHBOARD.setBorder(null);
+        DASHBOARD.setForeground(Color.WHITE);
 
         docText.setForeground(Color.WHITE);
         doc1.setVisible(true);
         doc2.setVisible(false);
-        DOCUMENT.setBorder(null);
+        DOCUMENT.setForeground(Color.WHITE);
 
         pmText.setForeground(Color.WHITE);
         PM1.setVisible(true);
         PM2.setVisible(false);
-        PRODUCT.setBorder(null);
+        PRODUCT.setForeground(Color.WHITE);
 
         plText.setForeground(Color.WHITE);
         PL1.setVisible(true);
         PL2.setVisible(false);
-        PRICE_LIST.setBorder(null);
+        PRICE_LIST.setForeground(Color.WHITE);
 
         stmText.setForeground(Color.WHITE);
         STM1.setVisible(true);
         STM2.setVisible(false);
-        STOCK.setBorder(null);
+        STOCK.setForeground(Color.WHITE);
 
         rpText.setForeground(Color.WHITE);
         RP1.setVisible(true);
         RP2.setVisible(false);
-        REPORTS.setBorder(null);
+        REPORTS.setForeground(Color.WHITE);
 
         cmText.setForeground(Color.WHITE);
         CM1.setVisible(true);
         CM2.setVisible(false);
-        CUSTOMER_SUPPLIERS.setBorder(null);
+        CUSTOMER_SUPPLIERS.setForeground(Color.WHITE);
 
         proText.setForeground(new Color(72, 143, 254));
         PRO2.setVisible(true);
         PRO1.setVisible(false);
-        PROMOTION.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+        PROMOTION.setForeground(new Color(72, 143, 254));
 
         usText.setForeground(Color.WHITE);
         US1.setVisible(true);
         US2.setVisible(false);
-        USER_SECURITY.setBorder(null);
+        USER_SECURITY.setForeground(Color.WHITE);
 
         seText.setForeground(Color.WHITE);
         SE1.setVisible(true);
         SE2.setVisible(false);
-        SETTINGS.setBorder(null);
+        SETTINGS.setForeground(Color.WHITE);
 
         jLabel10.setText("PROMOSTIONS");
         jDesktopPane1.removeAll();
@@ -1136,52 +1109,52 @@ public class Home extends javax.swing.JFrame {
         dhbText.setForeground(Color.WHITE);
         dhb1.setVisible(true);
         dhb2.setVisible(false);
-        DASHBOARD.setBorder(null);
+        DASHBOARD.setForeground(Color.WHITE);
 
         docText.setForeground(Color.WHITE);
         doc1.setVisible(true);
         doc2.setVisible(false);
-        DOCUMENT.setBorder(null);
+        DOCUMENT.setForeground(Color.WHITE);
 
         pmText.setForeground(Color.WHITE);
         PM1.setVisible(true);
         PM2.setVisible(false);
-        PRODUCT.setBorder(null);
+        PRODUCT.setForeground(Color.WHITE);
 
         plText.setForeground(Color.WHITE);
         PL1.setVisible(true);
         PL2.setVisible(false);
-        PRICE_LIST.setBorder(null);
+        PRICE_LIST.setForeground(Color.WHITE);
 
         stmText.setForeground(Color.WHITE);
         STM1.setVisible(true);
         STM2.setVisible(false);
-        STOCK.setBorder(null);
+        STOCK.setForeground(Color.WHITE);
 
         rpText.setForeground(Color.WHITE);
         RP1.setVisible(true);
         RP2.setVisible(false);
-        REPORTS.setBorder(null);
+        REPORTS.setForeground(Color.WHITE);
 
         cmText.setForeground(Color.WHITE);
         CM1.setVisible(true);
         CM2.setVisible(false);
-        CUSTOMER_SUPPLIERS.setBorder(null);
+        CUSTOMER_SUPPLIERS.setForeground(Color.WHITE);
 
         proText.setForeground(Color.WHITE);
         PRO1.setVisible(true);
         PRO2.setVisible(false);
-        PROMOTION.setBorder(null);
+        PROMOTION.setForeground(Color.WHITE);
 
         usText.setForeground(new Color(72, 143, 254));
         US2.setVisible(true);
         US1.setVisible(false);
-        USER_SECURITY.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+        USER_SECURITY.setForeground(new Color(72, 143, 254));
 
         seText.setForeground(Color.WHITE);
         SE1.setVisible(true);
         SE2.setVisible(false);
-        SETTINGS.setBorder(null);
+        SETTINGS.setForeground(Color.WHITE);
 
         jLabel10.setText("USER & SECURITY");
         jDesktopPane1.removeAll();
@@ -1194,52 +1167,52 @@ public class Home extends javax.swing.JFrame {
         dhbText.setForeground(Color.WHITE);
         dhb1.setVisible(true);
         dhb2.setVisible(false);
-        DASHBOARD.setBorder(null);
+        DASHBOARD.setForeground(Color.WHITE);
 
         docText.setForeground(Color.WHITE);
         doc1.setVisible(true);
         doc2.setVisible(false);
-        DOCUMENT.setBorder(null);
+        DOCUMENT.setForeground(Color.WHITE);
 
         pmText.setForeground(Color.WHITE);
         PM1.setVisible(true);
         PM2.setVisible(false);
-        PRODUCT.setBorder(null);
+        PRODUCT.setForeground(Color.WHITE);
 
         plText.setForeground(Color.WHITE);
         PL1.setVisible(true);
         PL2.setVisible(false);
-        PRICE_LIST.setBorder(null);
+        PRICE_LIST.setForeground(Color.WHITE);
 
         stmText.setForeground(Color.WHITE);
         STM1.setVisible(true);
         STM2.setVisible(false);
-        STOCK.setBorder(null);
+        STOCK.setForeground(Color.WHITE);
 
         rpText.setForeground(Color.WHITE);
         RP1.setVisible(true);
         RP2.setVisible(false);
-        REPORTS.setBorder(null);
+        REPORTS.setForeground(Color.WHITE);
 
         cmText.setForeground(Color.WHITE);
         CM1.setVisible(true);
         CM2.setVisible(false);
-        CUSTOMER_SUPPLIERS.setBorder(null);
+        CUSTOMER_SUPPLIERS.setForeground(Color.WHITE);
 
         proText.setForeground(Color.WHITE);
         PRO1.setVisible(true);
         PRO2.setVisible(false);
-        PROMOTION.setBorder(null);
+        PROMOTION.setForeground(Color.WHITE);
 
         usText.setForeground(Color.WHITE);
         US1.setVisible(true);
         US2.setVisible(false);
-        USER_SECURITY.setBorder(null);
+        USER_SECURITY.setForeground(Color.WHITE);
 
         seText.setForeground(new Color(72, 143, 254));
         SE2.setVisible(true);
         SE1.setVisible(false);
-        SETTINGS.setBorder(BorderFactory.createMatteBorder(2, 0, 2, 0, new Color(72, 143, 254)));
+        SETTINGS.setForeground(new Color(72, 143, 254));
 
         jLabel10.setText("SETTINGS");
         jDesktopPane1.removeAll();
@@ -1289,6 +1262,7 @@ public class Home extends javax.swing.JFrame {
     private javax.swing.JLabel jLabel11;
     private javax.swing.JLabel jLabel12;
     private javax.swing.JLabel jLabel13;
+    private javax.swing.JLabel jLabel14;
     private javax.swing.JLabel jLabel9;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JPanel jPanel2;
@@ -1297,7 +1271,6 @@ public class Home extends javax.swing.JFrame {
     private model.CustomeComponanets.PictureBox pictureBox1;
     private model.CustomeComponanets.PictureBox pictureBox2;
     private model.CustomeComponanets.PictureBox pictureBox4;
-    private model.CustomeComponanets.PictureBox pictureBox5;
     private model.CustomeComponanets.PictureBox pictureBox6;
     private model.CustomeComponanets.PictureBox pictureBox7;
     private javax.swing.JLabel plText;

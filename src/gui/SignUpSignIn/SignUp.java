@@ -6,6 +6,7 @@ import hibernate.ActiveStatus;
 import hibernate.Admin;
 import hibernate.HibernateUtil;
 import hibernate.Role;
+import java.awt.Color;
 import java.util.Date;
 import model.Util;
 import org.hibernate.Criteria;
@@ -18,6 +19,7 @@ public class SignUp extends javax.swing.JFrame {
 
     public SignUp() {
         initComponents();
+        setBackground(new Color(0,0,0,0));
 
         jTextField2.setOpaque(false);
         jTextField3.setOpaque(false);
@@ -62,8 +64,9 @@ public class SignUp extends javax.swing.JFrame {
         setUndecorated(true);
         setResizable(false);
 
+        jPanel1 = new model.CustomeComponanets.RoundedPanel(50);
         jPanel1.setBackground(new java.awt.Color(0, 0, 0));
-        jPanel1.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 5));
+        jPanel1.setForeground(new java.awt.Color(0, 0, 0));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         pictureBox1.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
